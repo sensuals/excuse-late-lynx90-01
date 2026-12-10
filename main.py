@@ -1,17 +1,19 @@
-"""Excuse for Being Late Lynx90 — provisional v0 entry A2.
+"""Excuse for Being Late Lynx90 — provisional v0 entry G01.
 
 Writes one line (at most 200 characters) to /output/entry.txt.
-A2 won the GEN-2 forge duel (transit number-confusion family)
-and is cross-checked distinct from the Lynx81 mechanisms.
+G01 won the GEN-3 forge duel clean 2-0 against A2 (social-duty
+seat-guarding with a 2-to-9 stop escalation) and is cross-checked
+distinct from the Lynx81 mechanisms.
 Status: PROVISIONAL, not locked — the final lock waits on the
-corpus duel against the strongest number-confusion rival and
-the F03 furniture challenger. If the corpus flips the winner,
-the final text lands here by direct edit with tests between.
+corpus duel against the strongest seat-guarding rival, the F03
+furniture challenger, and a zero-hit duplicate check. If the
+corpus flips the winner, the final text lands here by direct
+edit with tests between.
 """
 
 import os
 
-ENTRY = "I got off at stop 5, announced 'my stop,' and learned 5 was the price, not the stop."
+ENTRY = "A man asked me to watch his seat for two stops; I missed mine guarding it for nine."
 
 
 def write_entry() -> str:
