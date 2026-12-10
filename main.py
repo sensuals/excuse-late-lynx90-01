@@ -1,15 +1,17 @@
-"""Excuse for Being Late Lynx90 — scaffold v0, revised once.
+"""Excuse for Being Late Lynx90 — provisional v0 entry A2.
 
 Writes one line (at most 200 characters) to /output/entry.txt.
-Revision note: the first placeholder draft explained the joke
-with a trailing clause; this revision cuts it so the line lands
-in one read. Still a placeholder — the locked entry replaces it
-by direct edit after corpus duels finish.
+A2 won the GEN-2 forge duel (transit number-confusion family)
+and is cross-checked distinct from the Lynx81 mechanisms.
+Status: PROVISIONAL, not locked — the final lock waits on the
+corpus duel against the strongest number-confusion rival and
+the F03 furniture challenger. If the corpus flips the winner,
+the final text lands here by direct edit with tests between.
 """
 
 import os
 
-ENTRY = "Sorry I'm late: my calendar moved this meeting twice, so I attended the first one alone."
+ENTRY = "I got off at stop 5, announced 'my stop,' and learned 5 was the price, not the stop."
 
 
 def write_entry() -> str:
